@@ -19,4 +19,4 @@ Introduction to Java Generics: writing reusable, type-safe code using generic cl
 - Maven 3.9.11
 
 ## 🚀 Installation
-`git clone `
+`git clone https://github.com/Borgesjesk/S1.06-Generics.git`
